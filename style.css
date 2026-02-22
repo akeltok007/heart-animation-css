@@ -1,0 +1,26 @@
+*, *::before, *::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background: #000;
+    overscroll-behavior: none;
+    touch-action: none;
+}
+
+/* 
+  IMPORTANT: Do NOT set width/height on canvas via CSS.
+  The JS sets canvas.width and canvas.height to exact pixel dimensions,
+  so we let it fill naturally without CSS scaling distortion.
+*/
+canvas {
+    display: block;
+    position: fixed;
+    top: 0;
+    left: 0;
+}
